@@ -135,6 +135,7 @@ class DataApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'data_app',
       theme: ThemeData(colorSchemeSeed: Colors.indigo),
       initialRoute: '/',
